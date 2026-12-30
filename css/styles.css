@@ -9,7 +9,8 @@
   font-style: normal;
   font-weight: 200 800;
   font-display: swap;
-  src: url("../assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2");
+  src: url("../assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2")
+    format("woff2");
 }
 
 @font-face {
@@ -17,7 +18,8 @@
   font-style: italic;
   font-weight: 400;
   font-display: swap;
-  src: url("../assets/fonts/instrument-serif-latin-italic.woff2") format("woff2");
+  src: url("../assets/fonts/instrument-serif-latin-italic.woff2")
+    format("woff2");
 }
 
 /* ---------- Design tokens ---------- */
@@ -28,6 +30,8 @@
   --blue-300: #d4d4d4;
   --blue-400: #60a5fa;
   --blue-500: #3b82f6;
+  --blue-600: #2563eb;
+  --black-500:#797979;
   --black-600: #000000;
   --black-700: #404040;
   --blue-800: #1e40af;
@@ -59,7 +63,9 @@
   --peach-50: #fff7ed;
   --peach-100: #ffedd5;
 
-  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans:
+    "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    sans-serif;
   --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
 
   --container: 1200px;
@@ -152,8 +158,8 @@ button {
 }
 
 ::selection {
-  background: var(--blue-600);
-  color: #fff;
+  background: var(--black-600);
+  color: #c51919;
 }
 
 :focus-visible {
@@ -267,7 +273,7 @@ h2 {
 
 h2 em {
   padding-right: 0.06em;
-  color: var(--blue-600);
+  color: rgb(57, 57, 59);
   font-family: var(--font-serif);
   font-size: 1.1em;
   font-style: italic;
@@ -575,9 +581,21 @@ h2 em {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(ellipse 46% 56% at 78% 38%, rgba(51, 50, 50, 0.22), transparent 70%),
-    radial-gradient(ellipse 36% 42% at 10% 4%, rgba(46, 45, 45, 0.55), transparent 70%),
-    radial-gradient(ellipse 30% 32% at 98% 94%, rgba(253, 186, 116, 0.15), transparent 70%);
+    radial-gradient(
+      ellipse 46% 56% at 78% 38%,
+      rgba(51, 50, 50, 0.22),
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 36% 42% at 10% 4%,
+      rgba(46, 45, 45, 0.55),
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 30% 32% at 98% 94%,
+      rgba(253, 186, 116, 0.15),
+      transparent 70%
+    );
 }
 
 .hero-bg::before {
@@ -588,8 +606,16 @@ h2 em {
     linear-gradient(rgba(15, 23, 42, 0.045) 1px, transparent 1px),
     linear-gradient(90deg, rgba(15, 23, 42, 0.045) 1px, transparent 1px);
   background-size: 64px 64px;
-  -webkit-mask-image: radial-gradient(ellipse 60% 72% at 76% 45%, #000 10%, transparent 72%);
-  mask-image: radial-gradient(ellipse 60% 72% at 76% 45%, #000 10%, transparent 72%);
+  -webkit-mask-image: radial-gradient(
+    ellipse 60% 72% at 76% 45%,
+    #000 10%,
+    transparent 72%
+  );
+  mask-image: radial-gradient(
+    ellipse 60% 72% at 76% 45%,
+    #000 10%,
+    transparent 72%
+  );
 }
 
 .hero-layout {
@@ -630,14 +656,19 @@ h2 em {
   padding-right: 0.12em;
   padding-bottom: 0.06em;
   margin-right: -0.1em;
-  color: var(--blue-600);
+  color: var(--ink);
   font-family: var(--font-serif);
   font-size: 1.06em;
   font-style: italic;
   font-weight: 400;
   line-height: 0.98;
   letter-spacing: -0.025em;
-  background: linear-gradient(100deg, var(--blue-700) 0%, var(--blue-500) 55%, #0ea5e9 100%);
+  background: linear-gradient(
+    100deg,
+    var(--black-700) 0%,
+    var(--black-500) 55%,
+    #7b96a3 100%
+  );
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -735,7 +766,10 @@ h2 em {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: radial-gradient(rgba(255, 255, 255, 0.5) 1.4px, transparent 1.5px);
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.5) 1.4px,
+    transparent 1.5px
+  );
   background-size: 19px 19px;
   opacity: 0.6;
   -webkit-mask-image: linear-gradient(140deg, #000, transparent 70%);
@@ -750,7 +784,11 @@ h2 em {
   width: 300px;
   height: 300px;
   border-radius: 50%;
-  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0) 65%);
+  background: radial-gradient(
+    circle at 30% 30%,
+    rgba(255, 255, 255, 0.5),
+    rgba(255, 255, 255, 0) 65%
+  );
 }
 
 .hero-ring {
@@ -830,7 +868,13 @@ h2 em {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(8, 17, 32, 0.15) 0%, transparent 30%, transparent 62%, rgba(8, 17, 32, 0.55) 100%);
+  background: linear-gradient(
+    180deg,
+    rgba(8, 17, 32, 0.15) 0%,
+    transparent 30%,
+    transparent 62%,
+    rgba(8, 17, 32, 0.55) 100%
+  );
   pointer-events: none;
 }
 
@@ -1009,7 +1053,7 @@ h2 em {
   margin-left: auto;
   padding: 7px 8px 7px 10px;
   border-radius: 9px;
-  background: var(--blue-600);
+  background: var(--black-600);
   color: #fff;
   font-size: 0.68rem;
   font-weight: 700;
@@ -1166,8 +1210,20 @@ h2 em {
   flex: 1;
   min-width: 0;
   overflow: hidden;
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
-  mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 7%,
+    #000 93%,
+    transparent
+  );
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 7%,
+    #000 93%,
+    transparent
+  );
 }
 
 .marquee-track {
